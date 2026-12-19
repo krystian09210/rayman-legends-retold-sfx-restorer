@@ -8,6 +8,7 @@
 # Exclude tools and work directories (large generated files)
 /tools/*
 !/tools/build_mapping.py
+!/tools/export_sound_index.py
 /work/
 
 # Exclude reference/legacy data

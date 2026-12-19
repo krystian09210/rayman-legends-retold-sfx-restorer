@@ -20,7 +20,7 @@ If the mod can't find the original game, open `mods/RLR_SFX_Restore.ini` in Note
 
 In `mods/RLR_SFX_Restore.ini`, find `[SoundGroups]`. Set a group to `1` for the classic sounds or `0` for Retold. For example, `Enemies=0` keeps Retold's enemy sounds. Restart the game after saving.
 
-Player, enemy, world and interface effects start enabled. Ambience, cutscene effects and the short level-end cue are optional. [Settings and individual sound overrides](https://github.com/krystian09210/rayman-legends-retold-sfx-restorer/blob/main/docs/Development.md#settings-reference).
+Player, enemy, world and interface effects start enabled. Ambience, cutscene effects and the short level-end cue are optional. [Settings and individual sound overrides](https://github.com/krystian09210/rayman-legends-retold-sfx-restorer/blob/main/guides/HowItWorks.md#settings-reference).
 
 To uninstall, close the game and remove the three `RLR_SFX_Restore` files from the `mods` folder. For updates, keep a copy of your edited `.ini`.
 
@@ -28,7 +28,12 @@ To uninstall, close the game and remove the three `RLR_SFX_Restore` files from t
 
 Please open a [sound issue](https://github.com/krystian09210/rayman-legends-retold-sfx-restorer/issues/new/choose). Tell me **which level and character**, **what you did**, and **what sounded wrong**. For example, “Rayman’s charged attack keeps looping after I let go.” A short clip can help if you have one.
 
-Curious about a specific sound? The [sound index](https://github.com/krystian09210/rayman-legends-retold-sfx-restorer/tree/main/docs/sound-index) lists the names and IDs found in both games. [How the mod works and how to build it](https://github.com/krystian09210/rayman-legends-retold-sfx-restorer/blob/main/docs/Development.md).
+## What's in this repository?
+
+- [Guides](https://github.com/krystian09210/rayman-legends-retold-sfx-restorer/tree/main/guides) explains how the mod works and covers the extra settings.
+- [Sound library](https://github.com/krystian09210/rayman-legends-retold-sfx-restorer/tree/main/sound-library) lists sounds in both games and which ones the mod tries to swap.
+- [Source](https://github.com/krystian09210/rayman-legends-retold-sfx-restorer/tree/main/source) contains the code for the mod.
+- [Tools](https://github.com/krystian09210/rayman-legends-retold-sfx-restorer/tree/main/tools) contains scripts for rebuilding the sound lists.
 
 ## Credits
 

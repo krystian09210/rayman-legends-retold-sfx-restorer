@@ -13,7 +13,7 @@ if not exist "build" mkdir "build"
 call "%VCVARS%" >nul
 if errorlevel 1 exit /b 1
 
-cl /nologo /LD /O2 /MT /EHsc /W3 /std:c++17 /I"src" "src\main.cpp" ^
+cl /nologo /LD /O2 /MT /EHsc /W3 /std:c++17 /I"source" "source\main.cpp" ^
    /Fo"build\\" /Fe"build\RLR_SFX_Restore.asi" ole32.lib winmm.lib avrt.lib advapi32.lib
 if errorlevel 1 exit /b 1
 

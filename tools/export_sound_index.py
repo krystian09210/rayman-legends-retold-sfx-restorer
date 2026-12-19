@@ -33,14 +33,14 @@ def export_retold(directory, model):
     groups = model["switch_groups"] | model["state_groups"]
     write_table(
         directory,
-        "RetoldEvents.tsv",
+        "RetoldSoundEvents.tsv",
         ("Event ID", "Event name", "Authoring bank", "Playback type", "Branches resolved"),
         ((event_id, event["name"], event["bank"], event["type"], len(event["leaves"]))
          for event_id, event in events),
     )
     write_table(
         directory,
-        "RetoldBranches.tsv",
+        "RetoldSoundVariants.tsv",
         ("Event ID", "Branch number", "Conditions", "Wwise media IDs"),
         ((event_id, number, condition_text(branch["conds"], groups),
           ", ".join(map(str, branch["media"])))
@@ -48,7 +48,7 @@ def export_retold(directory, model):
     )
     write_table(
         directory,
-        "RetoldMedia.tsv",
+        "RetoldSoundFiles.tsv",
         ("Wwise media ID", "Source name"),
         ((media_id, fields["short"].replace("\\", "/"))
          for media_id, fields in sorted(model["media"].items())),
@@ -59,7 +59,7 @@ def export_legends(directory, index):
     with index.open(encoding="utf-8", newline="") as source:
         rows = [(path, {"P": "persistentLoading_PC.ipk", "B": "Bundle_PC.ipk"}[pack], int(size))
                 for pack, size, path in csv.reader(source, delimiter="	")]
-    write_table(directory, "Legends2013Samples.tsv", ("Virtual path", "PC archive", "Stored bytes"),
+    write_table(directory, "ClassicLegendsSoundFiles.tsv", ("Virtual path", "PC archive", "Stored bytes"),
                 sorted(set(rows), key=lambda row: (row[0].casefold(), row[1])))
 
 

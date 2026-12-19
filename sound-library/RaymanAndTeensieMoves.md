@@ -1,8 +1,8 @@
 # Player action lookup
 
-Use these action labels to find the relevant rows in [RetoldEvents.tsv](RetoldEvents.tsv). To resolve character and surface variations, use [RetoldBranches.tsv](RetoldBranches.tsv) and then [RetoldMedia.tsv](RetoldMedia.tsv).
+Use these action labels to find the relevant rows in [RetoldSoundEvents.tsv](RetoldSoundEvents.tsv). To resolve character and surface variations, use [RetoldSoundVariants.tsv](RetoldSoundVariants.tsv) and then [RetoldSoundFiles.tsv](RetoldSoundFiles.tsv).
 
-The 2013 names below are search terms for [Legends2013Samples.tsv](Legends2013Samples.tsv). They are candidates for an in-game comparison. Retold can combine several events in a single move.
+The 2013 names below are search terms for [ClassicLegendsSoundFiles.tsv](ClassicLegendsSoundFiles.tsv). They are candidates for an in-game comparison. Retold can combine several events in a single move.
 
 | Action | Retold Wwise event ID | Rayman 2013 candidates | Teensie 2013 candidates |
 | --- | --- | --- | --- |

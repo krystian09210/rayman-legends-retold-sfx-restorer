@@ -2,7 +2,7 @@
 
 The public v0.1.0 release reads sound files from the PC archives of Rayman Legends (2013) and decodes the enabled sounds into memory. When Retold requests an event with a matching rule, the plugin picks a recording for the character, surface or level and plays it through Windows audio. Otherwise Retold handles playback. Stereo recordings keep their left and right channels.
 
-The release uses a separate mixer and follows Retold's volume settings for the effects it replaces. Position, volume, timing and loops can differ from either game. A local test build is investigating playback through Wwise itself. [Sound index and test status](sound-index/README.md).
+The release uses a separate mixer and follows Retold's volume settings for the effects it replaces. Position, volume, timing and loops can differ from either game. A local test build is investigating playback through Wwise itself. [Sound index and test status](../sound-library/README.md).
 
 ## Settings reference
 
@@ -25,7 +25,7 @@ OriginalGamePath=D:\Games\Rayman Legends
 
 ### Individual sounds
 
-An entry in `[EventOverrides]` takes precedence over the group setting. Find the event ID in the [event list](SoundEvents.tsv) or in `RLR_SFX_Restore.events.tsv` beside the installed `.ini`. This example leaves Retold's sprint attack sound enabled.
+An entry in `[EventOverrides]` takes precedence over the group setting. Find the event ID in the [event list](../sound-library/ModSoundList.tsv) or in `RLR_SFX_Restore.events.tsv` beside the installed `.ini`. This example leaves Retold's sprint attack sound enabled.
 
 ```ini
 [EventOverrides]
@@ -38,4 +38,4 @@ Close and restart Retold after editing the configuration. To update the mod, clo
 
 Install Visual Studio 2022 Build Tools with the MSVC x64 compiler and Windows SDK. On Windows, run `build.bat`. The output is `build/RLR_SFX_Restore.asi`. The included mapping table is enough to build the plugin.
 
-`tools/build_mapping.py` generates the rules and event list. It requires local archive indexes and the Retold event model listed in the script. For a lookup of the inspected sounds, see the [sound index](sound-index/README.md).
+`tools/build_mapping.py` generates the rules and event list. It requires local archive indexes and the Retold event model listed in the script. For a lookup of the inspected sounds, see the [sound index](../sound-library/README.md).
