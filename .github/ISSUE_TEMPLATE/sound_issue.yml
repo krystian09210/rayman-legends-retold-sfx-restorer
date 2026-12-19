@@ -1,30 +1,30 @@
-name: Sound issue
-description: Report a missing, incorrect, or badly timed sound.
+name: Report a sound problem
+description: Tell us about a sound that is missing, too loud, out of sync, or stuck looping.
 title: "[Sound] "
 body:
   - type: input
     id: version
     attributes:
-      label: Mod version and Retold build
-      placeholder: v0.1.0, Steam Title Update 2
+      label: Mod version
+      placeholder: v0.1.0
     validations:
       required: true
   - type: textarea
     id: reproduce
     attributes:
-      label: Steps to reproduce
-      description: Include the level, character, and action.
+      label: Which level and character were you using? What did you do?
+      placeholder: I held Rayman's strong attack until it charged, then let go.
     validations:
       required: true
   - type: textarea
     id: sound
     attributes:
-      label: What you heard and what you expected
+      label: What did you hear? What did you expect?
+      placeholder: The charge sound kept playing after I let go.
     validations:
       required: true
   - type: textarea
-    id: log
+    id: extras
     attributes:
-      label: Event ID or relevant modloader.log lines
-      description: Remove private paths and account information before posting.
-
+      label: Clip, game version or log (optional)
+      description: If you add lines from mods/modloader.log, remove private paths and account information.

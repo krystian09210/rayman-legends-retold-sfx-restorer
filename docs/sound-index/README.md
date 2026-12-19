@@ -1,6 +1,8 @@
 # Sound index
 
-These tables cover the locally inspected Windows releases of Rayman Legends (2013) and Rayman Legends Retold (Steam, Title Update 2). They contain names, IDs, switch and state conditions, archive paths and sizes. Audio and game archives are excluded.
+Looking for a specific sound? Start with [Rayman and Teensie moves](PlayerActions.md) for attacks, footsteps and jumps, or search the tables below by name or ID. The files are tab-separated text and can be opened in a spreadsheet.
+
+The index covers the Windows version of Rayman Legends (2013) and Steam Retold, Title Update 2. File names and IDs tell us where to look. Some matches still need to be checked by playing both games. This index contains no audio.
 
 | Table | What it records |
 | --- | --- |
