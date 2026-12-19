@@ -9,6 +9,7 @@ These tables cover the locally inspected Windows releases of Rayman Legends (201
 | [Retold media](RetoldMedia.tsv) | Wwise media IDs and the source filenames reported by the bank metadata. |
 | [Legends 2013 samples](Legends2013Samples.tsv) | Sound sample paths found in the two original PC IPK indexes, with their archive and stored size. A filename establishes that the sample exists. Which action uses it still requires evidence from game data or playback. |
 | [Mod mappings](../SoundEvents.tsv) | The replacements configured in the experimental release. Presence in this table does not mean that a replacement was verified in game. |
+| [Player action lookup](PlayerActions.md) | Suggested event and sample lookup for Rayman and Teensie, with a charged-punch test checklist. |
 | [Native pilot](NativePilot.tsv) | The two local pilot targets and their validation status. The pilot is separate from the public v0.1.0 download. |
 
 To investigate a sound heard in Retold, start with its event ID from the log, find the branch for the character and surface, then look up its media IDs. Compare these with the 2013 sample paths and use an in-game comparison to confirm the action, the selected variation and any start, stop or loop behavior. Retold playback metadata alone cannot establish what the 2013 game used.
