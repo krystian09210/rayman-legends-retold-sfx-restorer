@@ -60,6 +60,8 @@ Please open an [issue](https://github.com/krystian09210/rayman-legends-retold-sf
 
 On Windows, install Visual Studio 2022 Build Tools with the MSVC x64 compiler and Windows SDK. Run `build.bat`. The output is `build\RLR_SFX_Restore.asi`. The checked-in mapping table is sufficient for a normal build.
 
+The [sound index](docs/sound-index/README.md) lists Retold events and media, and sample paths from the original PC game.
+
 The mapping generator is `tools/build_mapping.py`. Regenerating the table and catalog requires the local archive indexes and Retold event model listed in that script. The published files contain the generated mapping and virtual paths, with no extracted game data.
 
 ## Credits and rights
