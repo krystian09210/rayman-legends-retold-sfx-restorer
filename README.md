@@ -18,7 +18,7 @@ To update an existing installation, close Retold and replace the `.asi` and even
 
 ## Configure
 
-The plugin looks for the original game beside Retold, in Steam libraries, and in Windows installation records for Ubisoft Connect and GOG. If detection fails, set the path to the folder containing `persistentLoading_PC.ipk` and `Bundle_PC.ipk`. Different disks and folder names are supported. Compatibility with other editions requires compatible Windows IPK files.
+The plugin looks for the original game beside Retold, in Steam libraries, and in Windows installation records for Ubisoft Connect. If detection fails, set the path to the folder containing `persistentLoading_PC.ipk` and `Bundle_PC.ipk`. Different disks and folder names are supported. Compatibility with other editions requires compatible Windows IPK files.
 
 ```ini
 [Paths]
