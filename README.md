@@ -30,7 +30,7 @@ Set any group in `[SoundGroups]` to `1` for the classic sounds or `0` for Retold
 | Group | Default | Scope |
 | --- | --- | --- |
 | `Player` | On | Attacks, footsteps, jumps, and other player sounds |
-| `Enemies` | On | Enemy sounds, including the original Francky and Oger tickle laughs |
+| `Enemies` | On | Enemy sound effects |
 | `World` | On | World objects and interactions, including turnips, Champibumpers, and geysers |
 | `Interface` | On | Selected menu and results-screen effects |
 | `Ambience` | Off | Selected ambient sounds |
