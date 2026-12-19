@@ -1,0 +1,23 @@
+# RLR-SFX-Restore .gitignore
+# Exclude build outputs and temporary files
+/build
+/build.log
+*.wav
+*.wav.reset.wav
+
+# Exclude tools and work directories (large generated files)
+/tools/*
+!/tools/build_mapping.py
+/work/
+
+# Exclude reference/legacy data
+/ref/
+
+# Exclude IDE/project files
+*.sln
+*.vcxproj
+*.filters
+
+# Exclude OS files
+.DS_Store
+Thumbs.db

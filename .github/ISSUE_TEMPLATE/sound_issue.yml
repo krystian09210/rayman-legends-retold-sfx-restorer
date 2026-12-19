@@ -1,0 +1,30 @@
+name: Sound issue
+description: Report a missing, incorrect, or badly timed sound.
+title: "[Sound] "
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Mod version and Retold build
+      placeholder: v0.1.0, Steam Title Update 2
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: Include the level, character, and action.
+    validations:
+      required: true
+  - type: textarea
+    id: sound
+    attributes:
+      label: What you heard and what you expected
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Event ID or relevant modloader.log lines
+      description: Remove private paths and account information before posting.
+
